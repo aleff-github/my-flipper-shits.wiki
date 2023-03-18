@@ -1,9 +1,13 @@
 ## Script Documentation
 
 **Title**: Change Desktop Wallpaper
+
 **Author**: Aleff
+
 **Version**: 1.0
+
 **Category**: Prank
+
 **Target**: Linux (KDE based)
 
 ## Description:
