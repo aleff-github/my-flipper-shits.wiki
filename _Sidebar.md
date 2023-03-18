@@ -1,12 +1,12 @@
-* Home
-  * Windows
+* ## Home
+  * **Windows**
      * [Change Network Configuration](https://github.com/aleff-github/my-flipper-shits/wiki/Change-Network-Configuration---Linux)
 
      * [Close All Applications](https://github.com/aleff-github/my-flipper-shits/wiki/Close-All-Applications---Windows)
 
      * [Exfiltrate Process Info](https://github.com/aleff-github/my-flipper-shits/wiki/Exfiltrate-Process-Info---Windows)
 
-  * Linux
+  * **Linux**
 
      * [Change-Desktop-Wallpaper---Linux-KDE](https://github.com/aleff-github/my-flipper-shits/wiki/Change-Desktop-Wallpaper---Linux-KDE)
 
